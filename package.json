@@ -1,0 +1,44 @@
+{
+  "name": "mulberry-oats",
+  "displayName": "Mulberry Oats",
+  "description": "Warm dichromatic VS Code theme — A breakfast inspired Oat-Mulberry palette on a creamy-oat canvas.",
+  "version": "0.1.0",
+  "publisher": "backtierlabs",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "VS Code theme",
+    "color theme",
+    "light theme",
+    "warm theme",
+	"warm",
+	"creamy",
+    "oat",
+    "mulberry",
+    "dichromatic",
+	"two colours",
+    "cozy",
+    "earthy",
+    "minimal",
+    "low contrast",
+    "warm tones",
+    "tan",
+    "cream",
+    "purple",
+	"pink",
+    "backtier"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Mulberry Oats",
+        "uiTheme": "vs",
+        "path": "./themes/mulberry-oats-color-theme.json"
+      }
+    ]
+  }
+}
