@@ -597,7 +597,7 @@
     },
     {
       "scope": "invalid",
-      "settings": { "foreground": "#FAF6EE", "background": "#A8442A" }
+      "settings": { "foreground": "#D87A60", "background": "#A8442A" }
     },
     {
       "scope": "invalid.deprecated",
