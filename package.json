@@ -1,10 +1,19 @@
 {
   "name": "mulberry-oats",
   "displayName": "Mulberry Oats",
-  "description": "Warm dichromatic VS Code theme — A breakfast inspired Oat-Mulberry palette on a creamy-oat canvas.",
+  "description": "Warm dichromatic VS Code theme - A breakfast inspired Oat-Mulberry palette on a creamy-oat canvas.",
   "version": "0.1.0",
+  "icon": "assets/icon.png",
   "publisher": "backtierlabs",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arunkarthik11/Mulberry-Oats.git"
+  },
+  "homepage": "https://github.com/arunkarthik11/Mulberry-Oats#readme",
+  "bugs": {
+    "url": "https://github.com/arunkarthik11/Mulberry-Oats/issues"
+  },
   "engines": {
     "vscode": "^1.74.0"
   },
